@@ -80,7 +80,7 @@ Contributions are welcome. Please read the [contribution guidelines](#contributi
 
 - [OpenSSH](https://www.openssh.com) - `pkg install openssh` to SSH into your phone or out to a server.
 - [Mosh](https://mosh.org) - Resilient shell sessions on unstable mobile connections.
-- [Mexaroot](https://github.com/boy-offi9-inc/mexaroot) - One authenticated daemon linking Termux, proot distros, and your PC: `exec` / `shell` / `push` / `pull` / `status` / `doctor` over one protocol; sessions survive connection drops
+- [Mexaroot](https://github.com/boy-offi9-inc/mexaroot) - Authenticated daemon that links Termux, proot distros and a PC for remote commands, shells and file transfer.
 
 ## Tips and Workflows
 
