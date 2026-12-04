@@ -34,6 +34,7 @@ Contributions are welcome. Please read the [contribution guidelines](#contributi
 - [Termux:Widget](https://github.com/termux/termux-widget) - Start shell scripts from the home screen.
 - [Termux:Styling](https://github.com/termux/termux-styling) - Color schemes and fonts for Termux.
 - [Termux:Tasker](https://github.com/termux/termux-tasker) - Run Termux commands from Tasker.
+- [fterm](https://github.com/CrashedSystem/fterm) - Windows Terminal-style front-end for an existing Termux shell, with tabs, themes and a persistent Rust daemon.
 
 ## Editors and IDEs
 
