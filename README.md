@@ -1,6 +1,6 @@
-# Awesome Mobile Dev
+# Awesome Mobile Dev [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated list of tools, guides and workflows for **writing, building and shipping software from your phone**, with a focus on [Termux](https://github.com/termux/termux-app) on Android. [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+> A curated list of tools, guides and workflows for **writing, building and shipping software from your phone**, with a focus on [Termux](https://github.com/termux/termux-app) on Android. 
 
 No laptop? No problem. This list collects what actually works on a phone.
 
