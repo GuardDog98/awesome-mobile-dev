@@ -91,7 +91,7 @@ Contributions are welcome. Please read the [contribution guidelines](#contributi
 - **Extra keys:** Customize the extra keys row in `~/.termux/termux.properties` for Esc, Tab, Ctrl and arrows.
 - **Backups:** `tar` your `$HOME` regularly to shared storage.
 
-## Contributing
+
 
 Your contributions are always welcome!
 
@@ -103,8 +103,3 @@ Your contributions are always welcome!
 - No affiliate links, ads or self-promotion without real value.
 - Check that your link is not already in the list.
 
-## License
-
-[CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)
-
-To the extent possible under law, the contributors have waived all copyright and related rights to this work.
